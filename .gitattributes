@@ -1,0 +1,27 @@
+# Preserve the byte-level source and protocol fingerprints of the locked five-ETF study.
+chronoetf/backtest.py text eol=crlf
+chronoetf/cash_anchor_study.py text eol=lf
+chronoetf/cash_sleeve.py text eol=crlf
+chronoetf/constrained_return.py text eol=crlf
+chronoetf/drawdown_research.py text eol=crlf
+chronoetf/horizon.py text eol=lf
+chronoetf/joint_control_study.py text eol=lf
+chronoetf/joint_signals.py text eol=lf
+chronoetf/prepare_daily.py text eol=lf
+chronoetf/relative_cap_diagnostic.py text eol=lf
+chronoetf/residual_policy.py text eol=crlf
+chronoetf/risk.py text eol=lf
+chronoetf/sleeves.py text eol=crlf
+chronoetf/strategy.py text eol=crlf
+chronoetf/tmave.py text eol=lf
+chronoetf/volatility_policy.py text eol=lf
+report/evidence/forward_qlike/frozen.json text eol=crlf
+report/evidence/forward_qlike/PROTOCOL.md text eol=lf
+report/evidence/joint_controls/forward_lock.json text eol=crlf
+report/evidence/joint_controls/PROTOCOL.md text eol=lf
+report/evidence/joint_controls/relative_cap/forward_lock.json text eol=crlf
+report/evidence/joint_controls/RELATIVE_CAP_DIAGNOSTIC.md text eol=lf
+report/validate_short_memory.py text eol=lf
+replay/** text eol=lf
+report/evidence/replay/** text eol=lf
+chronoetf/results/joint-forward/** text eol=crlf

@@ -1,0 +1,27 @@
+{
+  "purpose": "historical_engineering_rehearsal",
+  "counts_toward_independent_sample": false,
+  "verified_with_archive_as_of": "2026-11-27",
+  "official_forward_sessions": 0,
+  "official_mature_weeks": 0,
+  "market_intake": {
+    "observed_market_days": 20,
+    "risky_symbols_verified": 5,
+    "cash_same_as_cached_archive": true,
+    "calendar_gap_rejected": true
+  },
+  "rehearsal": {
+    "rehearsal_start": "2025-12-22",
+    "rehearsal_end": "2026-11-27",
+    "historical_sessions_used": 226,
+    "historical_mature_weeks_used": 47,
+    "forward_path_count": 40,
+    "primary_interval_count": 18,
+    "supplementary_interval_count": 20,
+    "unmet_gate_suppressed_interval": true,
+    "included_cash_dividend_cycle": true,
+    "model_training_ended_by_year": 2025
+  },
+  "study_lock_sha256": "3e37f3cf66398ac61f97823cb6c8a2c7d132c20c16efda4ea0203edd99aff5ab",
+  "relative_lock_sha256": "495eaca7fbdda3ac1bc265110a4408a17f6b2437811f14b3b5b01a991e0e1d7d"
+}

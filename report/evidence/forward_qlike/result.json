@@ -1,0 +1,48 @@
+{
+  "update": "2026-11-27",
+  "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get",
+  "added_sessions": 20,
+  "mature_pairs": 3,
+  "post_lock_signal_pairs": 0,
+  "mean_qlike": {
+    "short": 0.2828423798589362,
+    "joint_static": 0.08418760952891942
+  },
+  "mean_paired_delta": 0.19865477033001677,
+  "interval_status": "insufficient_sample",
+  "minimum_sessions": 126,
+  "minimum_pairs": 25,
+  "intervals": [],
+  "price_checks": {
+    "510300": {
+      "overlap_days": 17,
+      "price_multiplier": 1.0,
+      "maximum_relative_price_error": 0.0,
+      "source_sha256": "ffc468dcdeed9ea2f8fcc51dfbd9f23c3eda5e1c8564b6abb10fdcb9f309c7a8"
+    },
+    "510500": {
+      "overlap_days": 17,
+      "price_multiplier": 1.0,
+      "maximum_relative_price_error": 0.0,
+      "source_sha256": "88f012ceef9c3a9b7600cdcb13d05869493327b2800491a8ef5ee30b19501612"
+    },
+    "159915": {
+      "overlap_days": 17,
+      "price_multiplier": 1.0,
+      "maximum_relative_price_error": 0.0,
+      "source_sha256": "96b5431bfa904954b7fd3e18127c5e44d51fdc3139cdd0861bc4c16ff2ee3ae2"
+    },
+    "518880": {
+      "overlap_days": 17,
+      "price_multiplier": 1.0,
+      "maximum_relative_price_error": 0.0,
+      "source_sha256": "b38ba209a7a1f9aeac43f95d0fe71dc457ac75840c192d6bd57cfc9c941e2747"
+    },
+    "511010": {
+      "overlap_days": 17,
+      "price_multiplier": 1.0,
+      "maximum_relative_price_error": 0.0,
+      "source_sha256": "92c31be9e2a01890ae53e0aeaa5c891c43d762edc6477da9c1fd977cd7eae110"
+    }
+  }
+}

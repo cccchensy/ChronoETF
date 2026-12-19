@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="395" viewBox="0 0 960 395" role="img" aria-labelledby="title desc">
+  <title id="title">T-MAVE 风险预测、成交与标签时序</title>
+  <desc id="desc">收盘可知的价格压力和已兑现的历史 EWMA 误差更新快慢记忆。t 日收盘预测，t+1 日开盘执行，t+6 日开盘标签成熟。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#0072b2"/>
+    </marker>
+  </defs>
+  <rect width="960" height="395" fill="white"/>
+  <g font-family="SimSun, Songti SC, Noto Serif CJK SC, serif" fill="#142d4e">
+    <text x="16" y="29" font-size="24" font-weight="bold">t 日收盘 · 只用此刻可知的信息</text>
+    <g fill="#f1f5fa" stroke="#345273" stroke-width="1.5">
+      <rect x="16" y="55" width="240" height="57" rx="5"/>
+      <rect x="16" y="126" width="240" height="57" rx="5"/>
+      <rect x="323" y="55" width="320" height="128" rx="5"/>
+      <rect x="710" y="55" width="234" height="128" rx="5"/>
+    </g>
+    <g text-anchor="middle">
+      <g font-size="21" font-weight="bold">
+        <text x="136" y="91">当日价格压力</text>
+        <text x="136" y="162">已兑现的 EWMA 误差</text>
+        <text x="483" y="89">两路各更新快状态和慢锚点</text>
+        <text x="827" y="89">五日方差预测</text>
+      </g>
+      <g font-size="18">
+        <text x="483" y="122">按三时钟衰减，再写入事件</text>
+        <text x="483" y="152">快状态响应冲击，慢写入需确认</text>
+        <text x="827" y="122">静态特征 + 四个状态</text>
+        <text x="827" y="152">残差读出与历史收缩</text>
+      </g>
+    </g>
+    <g stroke="#0072b2" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M256 84 H312"/>
+      <path d="M256 154 H312"/>
+      <path d="M643 119 H699"/>
+      <path d="M55 226 H903"/>
+    </g>
+    <g fill="#0072b2" stroke="white" stroke-width="2">
+      <circle cx="59" cy="226" r="6"/>
+      <circle cx="397" cy="226" r="6"/>
+      <circle cx="875" cy="226" r="6"/>
+    </g>
+    <g font-size="22" font-weight="bold">
+      <text x="16" y="261">t 日收盘</text>
+      <text x="337" y="261">t+1 日开盘</text>
+      <text x="944" y="261" text-anchor="end">t+6 日开盘</text>
+    </g>
+    <g font-size="18">
+      <text x="16" y="288">生成预测和目标仓位</text>
+      <text x="337" y="288">调仓并计费</text>
+      <text x="944" y="288" text-anchor="end">五日标签成熟</text>
+    </g>
+    <path d="M397 306 v12 H875 v-12" fill="none" stroke="#345273" stroke-width="1.5"/>
+    <text x="636" y="349" font-size="20" text-anchor="middle">五段开盘到开盘收益，以信号日权重计算</text>
+    <text x="636" y="378" font-size="18" text-anchor="middle">平方后取均值，成熟后才可纳入后续年度拟合</text>
+  </g>
+</svg>

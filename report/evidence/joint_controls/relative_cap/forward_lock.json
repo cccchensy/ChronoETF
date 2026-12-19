@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-29",
+  "fingerprints": {
+    "protocol_sha256": "3d528a48cea9082d7572719b9fdfaff2b4c46c7c34d3025208645164f9ef9607",
+    "engine_sha256": "8cd11d9493aa911080d9c09c8e50c70bed5749710120879a7ff3be5df1b332ee",
+    "registered_forward_sha256": "3e37f3cf66398ac61f97823cb6c8a2c7d132c20c16efda4ea0203edd99aff5ab",
+    "factor": 0.8
+  },
+  "development_scalars": {
+    "ewma": 1.0650331050677317,
+    "garch_tmave": 1.0599049797195834
+  }
+}
