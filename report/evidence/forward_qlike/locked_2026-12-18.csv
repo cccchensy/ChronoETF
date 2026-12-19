@@ -1,0 +1,2 @@
+signal_date,execution_date,label_date,realized,short_forecast,short_qlike,joint_static_forecast,joint_static_qlike,paired_delta,sample_type
+2026-12-04,2026-12-07,2026-12-14,0.00010561513094217102,0.00019616047256409616,0.15754330621907653,0.00032990127638724616,0.4591334264917397,-0.3015901202726632,post_lock_signal

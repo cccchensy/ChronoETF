@@ -1,6 +1,7 @@
 __pycache__/
 *.pyc
 .venv/
+/report/*.pdf
 chronoetf/data/
 chronoetf/results/*
 !chronoetf/results/20261115-225115/
@@ -57,12 +58,15 @@ chronoetf/results/20261116-195751/*
 chronoetf/results/20261121-235427/*
 !chronoetf/results/20261121-235427/economics.csv
 !chronoetf/results/20261121-235427/evidence.json
-!chronoetf/results/20261121-235427/risk_control.png
 !chronoetf/results/20261121-235427/drawdown_intervals.png
 
 !chronoetf/results/20261122-133621/
 chronoetf/results/20261122-133621/*
 !chronoetf/results/20261122-133621/economics.csv
 !chronoetf/results/20261122-133621/evidence.json
-!chronoetf/results/20261122-133621/return_risk.png
-!chronoetf/results/20261122-133621/paired_return.png
+
+/.local-cache/
+/replay/data/
+/replay/output/
+/replay/*.sqlite*
+/SX-CH-004/

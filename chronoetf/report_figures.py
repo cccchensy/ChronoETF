@@ -19,7 +19,7 @@ MUTED = "#526174"
 GRID = "#E2E8F0"
 
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / "report_assets"
+OUT = ROOT.parent / "report" / "figures"
 OLD = ROOT / "results/20261116-163605"
 RESIDUAL = ROOT / "results/20261116-190622"
 TRANSFER = ROOT / "results/20261116-195751"

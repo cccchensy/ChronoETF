@@ -135,7 +135,7 @@ python -B -X utf8 chronoetf/build_data_module.py
 
 ## 保留完整 T-MAVE 的收益增强实验
 
-运行 `python -B -X utf8 chronoetf/backtest.py --enhance`，审计运行 `python -B -X utf8 chronoetf/audit_enhancement.py chronoetf/results/20261116-182855`（新运行替换目录）。协议见根目录 `RESEARCH_GOAL.md`，完整解释见 `ChronoETF_技术手册.md` 第 16–18 节。
+运行 `python -B -X utf8 chronoetf/backtest.py --enhance`，审计运行 `python -B -X utf8 chronoetf/audit_enhancement.py chronoetf/results/20261116-182855`（新运行替换目录）。协议见根目录 [RESEARCH_GOAL.md](../RESEARCH_GOAL.md)，复算说明见 [技术手册](../report/ChronoETF_技术手册.md#s12)。
 
 完整快慢记忆、三类时钟和事件写入门控保持不变。新增股票/黄金分组方差读出，以 20/60 日收缩相关矩阵构造半正定协方差，在不超过原共同缩仓预测风险的约束下尽量保留基础配置。另比较半幅、回补、组合以及开发期风险校准；EWMA、固定双记忆、仅交易日作为同算法对照。现金净年收益 0/1/2% 仅为假设情景。
 

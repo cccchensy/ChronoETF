@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "training_boundary_folds": 9,
+  "forecast_weeks": {
+    "development": 149,
+    "replay": 145
+  },
+  "paired_account_rows_rechecked": 28200,
+  "same_fee_cagr_sharpe_and_drawdown_reconciled": true,
+  "max_development_vol_matching_gap": 5.508225355e-09,
+  "files": {
+    "a05_weights.pt": "89a04773c609b06e9d1ef46e50a06644c3c5de596f26b32204ed40ec936fce96",
+    "chrono_shrinkage.csv": "084a0e3adc48b5afcf28e1034ff8fa3cf4cc5dd6ea8e942f78d12fa0065b067e",
+    "daily_backtest_5bps.csv": "bd74fabd36b09694698e1fb87838ec587af01eb560cb48fc27b64cb9ee0b6517",
+    "economic_intervals_5bps.csv": "873dddc591d79910e77e3b59859107b14bdc542dd5b590d473af48d1fc24e6d7",
+    "forecast_intervals.csv": "1f8d2f33ffe5b297610a3cb614261c226da71580d6f1ea099b38f7150d5ac077",
+    "forecast_losses.csv": "701bac65bd2d6e6a509d094f76ef7ed28e5923b72a494848ee9fd81b60988f26",
+    "forecast_scores.csv": "5fb46f4fe2eacd1cf8877dba0c9bdb25213409960301d816121abcf8f4b539c0",
+    "portfolio_metrics.csv": "2878678745d7b54769f06bc47032a9bcf3090dfb46c6692fc525b58beb4e4079",
+    "protocol.json": "f6e0cd201fcf9f64b99be2afd685811ae269b0d70c275887c6f5c5c3d8376eba",
+    "risk_calibration.csv": "0cb9c9d7b6e3679d71a1924fca73cf25272399c1f6dfddbcfe033bbcaa84638f",
+    "train_folds.csv": "a45d357e823d55c29ca3903dbada54e392bea6c0a8023962c0d7e7bc625eaed8",
+    "weekly_forecasts.csv": "d5e023cb9d61b9ba330544581e3f590822d8cdc07c6f2e232328b63e18e26a13"
+  },
+  "recovered_output_receipt": "Exported complete scores, portfolio tables and weights were verified after the result receipt encountered a NumPy integer serialization error. The executable now casts these fields to Python integers."
+}

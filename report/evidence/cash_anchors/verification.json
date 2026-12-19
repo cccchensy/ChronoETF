@@ -1,0 +1,73 @@
+{
+  "input_hashes": {
+    "510300_150105-261030.csv": "992323b2caaa616044203d2465715f21ddf122edb0c56e7fb60ceea19b688f1c",
+    "510500_150105-261030.csv": "7d1a681c9305fcf291a2af853ee845b082a33d4c1ebf688cca829cc0b399a776",
+    "159915_150105-261030.csv": "04343ca30ad6c79f1df19bda674af3f18013355db203353f3060db6e9cf8394a",
+    "518880_150105-261030.csv": "8840198ced2149973b5cffee82ce7d77a222670f3b4502aac8806f04f2ec1c63",
+    "511010_150105-261030.csv": "93c7a04299be40a79569220d9a5db8f8bf1e387ea462e715bf166c559e325cac"
+  },
+  "cash_source": {
+    "symbol": "511880",
+    "source": "https://proxy.finance.qq.com/ifzqgtimg/appstock/app/fqkline/get",
+    "basis": "day / raw",
+    "filename": "511880_201231-261030_raw.csv",
+    "sha256": "d3c3600ea6e8e7a4ce13a13ab70be8ccee1992c4761b4da8520505604a385b1a",
+    "rows": 1411,
+    "first": "2020-12-31",
+    "last": "2026-10-30",
+    "trading_source": "https://edu.sse.com.cn/etfgame/gametopic/c/4940402.shtml",
+    "lot_source": "https://www.sse.com.cn/assortment/fund/etf/question/",
+    "announcements": [
+      {
+        "announced": "2021-12-28",
+        "record": "2021-12-30",
+        "ex": "2021-12-31",
+        "paid": "2022-01-06",
+        "per_share": 2.142,
+        "raw_open_gap": -2.1159999999999997,
+        "source": "https://static.cninfo.com.cn/finalpage/2021-12-28/1212036246.PDF"
+      },
+      {
+        "announced": "2022-12-27",
+        "record": "2022-12-29",
+        "ex": "2022-12-30",
+        "paid": "2023-01-05",
+        "per_share": 1.717,
+        "raw_open_gap": -1.659000000000006,
+        "source": "https://www.howbuy.com/fund/info/dtl/5118803094266.htm"
+      },
+      {
+        "announced": "2023-12-26",
+        "record": "2023-12-28",
+        "ex": "2023-12-29",
+        "paid": "2024-01-04",
+        "per_share": 1.783,
+        "raw_open_gap": -1.7279999999999944,
+        "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2023-12-26/511880_20231226_116U.pdf"
+      },
+      {
+        "announced": "2024-12-26",
+        "record": "2024-12-30",
+        "ex": "2024-12-31",
+        "paid": "2025-01-06",
+        "per_share": 1.5521,
+        "raw_open_gap": -1.543999999999997,
+        "source": "https://static.cninfo.com.cn/finalpage/2024-12-26/1222146837.PDF"
+      },
+      {
+        "announced": "2025-12-26",
+        "record": "2025-12-30",
+        "ex": "2025-12-31",
+        "paid": "2026-01-07",
+        "per_share": 1.1553,
+        "raw_open_gap": -1.1329999999999956,
+        "source": "https://www.sse.com.cn/disclosure/fund/announcement/c/new/2025-12-26/511880_20251226_IIQW.pdf"
+      }
+    ]
+  },
+  "code_sha256": "517b0dc6b5c37ea9b9dedcb235866fa89b936e7e826f316a525d75e8d7f5da5e",
+  "protocol_sha256": "07de9846b681cc6ac8e6d78f2b7049d4e6d300f7ee1963f7a48519bd5968c60f",
+  "ledger_checks": 54,
+  "ledger_rows": 36882,
+  "scoring_weeks": 145
+}

@@ -1,0 +1,13 @@
+{
+  "verified_through": "2026-12-18",
+  "events": [],
+  "sources": [
+    "https://fundf10.eastmoney.com/fhsp_511880.html",
+    "https://api.fund.eastmoney.com/f10/JJGG?fundcode=511880&pageIndex=1&pageSize=100&type=0"
+  ],
+  "scope": "public bulletin and fund distribution history, not an exchange delivery timestamp",
+  "hashes": [
+    "df49ee17f39f337dcdfc780290a59804176e1ca85c564419ff64cd399dd1bfce",
+    "bfcfb023c50f1c44830b1cb2c5104eab3a06f9a3d8d3536ca785fe6b5915fdf7"
+  ]
+}

@@ -77,8 +77,9 @@ def simulate_cash(market, targets, interval, risky_bps, quotes, events, cash_bps
     week = dates.to_period("W-SUN")
     scheduled = np.r_[False, week[1:] != week[:-1]]
     risky_rate, money_rate = risky_bps / 10_000, cash_bps / 10_000
-    records = {dates.get_loc(x["record"]): (dates.get_loc(x["ex"]), dates.get_loc(x["paid"]), x["per_share"] / CAPITAL)
-               for x in events}
+    records = {dates.get_loc(x["record"]): (dates.get_loc(x["ex"]), dates.get_indexer([x["paid"]])[0],
+                                           x["per_share"] / CAPITAL)
+               for x in events if pd.Timestamp(x["ex"]) in dates}
     cash, nav, shares = 1., 1., 0
     last_money, receivable = 0., 0.
     pending = np.zeros(len(CODES), dtype=bool)

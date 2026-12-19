@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-11-27",
+  "protocol_sha256": "3d528a48cea9082d7572719b9fdfaff2b4c46c7c34d3025208645164f9ef9607",
+  "engine_sha256": "8cd11d9493aa911080d9c09c8e50c70bed5749710120879a7ff3be5df1b332ee",
+  "registered_forward_sha256": "3e37f3cf66398ac61f97823cb6c8a2c7d132c20c16efda4ea0203edd99aff5ab",
+  "factor": 0.8,
+  "primary_archive_sha256": "275bbaae04ef0058b18c635afc08093f8eef065a19cbcc5ede30935e2c7a2be9",
+  "relative_lock_sha256": "495eaca7fbdda3ac1bc265110a4408a17f6b2437811f14b3b5b01a991e0e1d7d",
+  "forward_sessions": 0,
+  "forward_mature_weeks": 0,
+  "forward_interval_ready": false
+}

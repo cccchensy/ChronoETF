@@ -1,0 +1,66 @@
+{
+  "assets": [
+    "510300",
+    "510500",
+    "159915",
+    "518880",
+    "511010"
+  ],
+  "backtest": "ChronoETF residual books: common budget and development-vol matched 75/90; fee 5/10/25 bps",
+  "batch": 32,
+  "candidate": "QuantForge A05 qf_ram retrained as an EWMA offset log-variance head",
+  "clocks": "Unchanged A05 unit-session recurrence",
+  "controls": [
+    "ewma",
+    "calibrated",
+    "joint_full_paired",
+    "short_paired"
+  ],
+  "development": "2021–2023",
+  "forecast": "ChronoETF original weekly H5 open-to-open variance",
+  "hidden": 32,
+  "input_hashes": {
+    "159915_150105-261030.csv": "04343ca30ad6c79f1df19bda674af3f18013355db203353f3060db6e9cf8394a",
+    "510300_150105-261030.csv": "992323b2caaa616044203d2465715f21ddf122edb0c56e7fb60ceea19b688f1c",
+    "510500_150105-261030.csv": "7d1a681c9305fcf291a2af853ee845b082a33d4c1ebf688cca829cc0b399a776",
+    "511010_150105-261030.csv": "93c7a04299be40a79569220d9a5db8f8bf1e387ea462e715bf166c559e325cac",
+    "518880_150105-261030.csv": "8840198ced2149973b5cffee82ce7d77a222670f3b4502aac8806f04f2ec1c63"
+  },
+  "inputs": "Seven ChronoETF joint_static features; sixty daily rows, latest weekly weights causally held",
+  "lookback": 60,
+  "loss": "QLIKE with raw EWMA offset",
+  "optimizer": "AdamW lr .002 weight_decay .001",
+  "primary": "Historical four-week paired QLIKE A05 minus joint_full_paired",
+  "replay": "2024-01-02 to 2026-10-30 previously viewed history",
+  "seed_aggregation": "Mean log correction, followed by ChronoETF clipping and paired one-SE shrinkage",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "sources": {
+    "RESIDUAL_RESEARCH_PROTOCOL.md": "1d1bcd9e7f9309f4a58ec62ad540cd9c67a8805f97cbf62bb2760d3741510d23",
+    "chronoetf/backtest.py": "6d77934a8b9a0c014ef6015d500531a47252c033bb8c18567d3b0af311c25bb8",
+    "chronoetf/drawdown_research.py": "8788811bc432fb81c5e0bc1f1b897d28bb13ece761af48061aeed499142dc037",
+    "chronoetf/residual_policy.py": "4f14533996904bb75f2691764baa875326e01a5daa7ad87b8e7838f9bbe313eb",
+    "chronoetf/results/20261116-190622/manifest.json": "eb76e081c5e2b839161f19fbba0fbeff7f97f886fbee1cc24f21143a811158f5",
+    "chronoetf/results/20261116-190622/portfolio_metrics.csv": "59b26ff668e3ff06098a0977a0cd8ddbce7a210336cf7eeba2b743f812e1b66c",
+    "chronoetf/results/20261116-190622/weekly_forecasts.csv": "94314ccdd7573199bacaf48bb0d414ed621dddfaf0d1e8d5b51db2181db156a5",
+    "chronoetf/results/20261121-235427/forecast_scores.csv": "b4bbf4c2e2e11e182cf7ef0d5413633881a150a6cb568e0e221cc7eaa7d449b1",
+    "chronoetf/risk.py": "bc606e0a217a44bd96ffdabdd84c317ca809b5f29f25f903566487a266fba4fc",
+    "chronoetf/sleeves.py": "b324fe6dcfc5a47e50b5e83826529a27b8365075a220a543769678f529256d7c",
+    "chronoetf/strategy.py": "2382bafc140c8786e5c6ad48335c648637d6ec40989260898c16f4b368126391",
+    "chronoetf/volatility_policy.py": "e81d709dc9501a2c4919d53907bc73ccee30f55f8d3ff53a84856d1dec764bd5",
+    "QuantForge/scripts/compare_chronoetf_a05.py": "022dabd2a58fead118d0ad37a9b538d7f239ab1ae874f1fa889a6fa53c7d731f",
+    "QuantForge/src/quantforge/models/qf_ram.py": "9b05e6deb7610110a9e917883563faf872db793edb0c2860dc9c9cbd52867a6f",
+    "QuantForge/src/quantforge/models/sequence.py": "0610dac2f9778dfd1f404c5c88f73f7e3c361b2929531659d7c87b69dd3fac93"
+  },
+  "standardization": "Unique finite days of eligible training windows, clip to [-3,3]",
+  "updates": 600,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "python": "3.13.0",
+    "torch": "2.8.0+cu126"
+  }
+}

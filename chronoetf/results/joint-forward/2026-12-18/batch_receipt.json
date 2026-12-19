@@ -1,0 +1,34 @@
+{
+  "as_of": "2026-12-18",
+  "exchange_calendar_sources": [
+    "https://www.sse.com.cn/disclosure/dealinstruc/closed/",
+    "https://investor.szse.cn/English/services/trading/calendar/index.html"
+  ],
+  "forward_sessions": 10,
+  "forward_mature_weeks": 1,
+  "forward_interval_ready": false,
+  "primary_lock_sha256": "3e37f3cf66398ac61f97823cb6c8a2c7d132c20c16efda4ea0203edd99aff5ab",
+  "relative_lock_sha256": "495eaca7fbdda3ac1bc265110a4408a17f6b2437811f14b3b5b01a991e0e1d7d",
+  "files_sha256": {
+    "511880_announcements.json": "8a02891543178a07e21b88386334b413fd621976275d25f18f4e00ab8595ff45",
+    "forward_summary.md": "e3aeaf73594a6f9cca1ca8bfb963c608463e5ae22962934effba5fab425a0ecb",
+    "market/159915.csv": "e0520b055367b0ccf6b7664d72c81223d8ee1c4eb72beb2bc87aa54cd2fcc745",
+    "market/510300.csv": "2d89126cc7ecae294b4fe3ba696f339401e11f9cfebfa73cecb2b49b7669f7fd",
+    "market/510500.csv": "4e815682e0f08a70ee56ff9104b32f3c2b85deaa608c25791b4b0ec4fbdd0849",
+    "market/511010.csv": "507b616f89231d4886238a3ddb80c017bfcc5591ab86812b9129ebcfa1e8f5cb",
+    "market/511880.csv": "c4ade78bacc5ea7205947c715049284c097f112e9e1708f324bcaf39199dd993",
+    "market/518880.csv": "e81ee666ceebd4a237741dd3023617fccf30225c3399123cf85d304265a98563",
+    "primary/calibration.csv": "3af221a3e1c5af470d464bccf87dfa18a27923a31d8c9e4e08a990fdeefe518f",
+    "primary/intervals.csv": "78fa1cb8a229dd861842335ffb37a96a1a53c70781519f32ca62d038e68d4c2a",
+    "primary/matched_daily_returns.csv": "dcde3b61e8f86694e9b1290b26ec00f6a1e1effc384d0ddb24b9ebdbc1381297",
+    "primary/portfolio.csv": "0a111e4a417613dd271ff6e86393ab0b6e12a1051edf9374d77da60f43577599",
+    "primary/tail_scores.csv": "ef00be85d94bfbbd1224e36fc8132c2ff70d0510cdec311a1fc096d675354d77",
+    "primary/verification.json": "d741611d8db0eb172103aa36c417f9bb2a1db8379688efb1a311bd1b53e98ff1",
+    "relative_cap/daily_returns.csv": "a20f56e8f54d71a56ad4528afef79ab615a0ffd5b88b7715cd1d89361e1718f1",
+    "relative_cap/intervals.csv": "9e0bbef11777815dfaec1cb83d36d65ef3fce29a599faaeae23678bfdd65e12b",
+    "relative_cap/portfolio.csv": "e1fbeeb6dc191a7dfbc32ac9ee191720229d478209f7051a41525a985e570d1e",
+    "relative_cap/signals.csv": "e3ed593c1db32c2901eefe8ca6566d2b98f0f5ebda5d212ec8170fd28bf52d0c",
+    "relative_cap/verification.json": "50948fda867f30915a61ffaaec11f021ac5a3e42c6e1103fe76872c4e2394585",
+    "sessions.csv": "ee579eef6dc036ebcbb8f1a487067d61897225cb3d3971f8446466a12ea7fa87"
+  }
+}
