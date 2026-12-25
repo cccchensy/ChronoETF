@@ -4,6 +4,12 @@
 
 [研究报告](report/ChronoETF.md) · [技术手册](report/ChronoETF_技术手册.md) · [五资产研究代码](chronoetf/README.md) · [七资产复现指南](replay/README.md)
 
+## 五资产波动率预测与校准
+
+[研究过程、对照结果与调仓实例](report/volatility-calibration.md)
+
+在 145 个共同预测周中，先按年度校准传统方差预测，再用价格压力和已兑现的历史预测误差动态修正。完整 T-MAVE 相对校准后的 EWMA、GARCH 和 HAR 分别降低平均 QLIKE **8.00%、13.70% 和 16.28%**。三组配对差的 95% 区间均包含零。扣费后组合波动率均下降，净夏普也随之降低。
+
 ## 哪些场景更有用
 
 | 研究问题 | 历史配对结果 | 样本与证据 |
